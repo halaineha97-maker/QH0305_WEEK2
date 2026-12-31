@@ -1,0 +1,18 @@
+Park: Disneyland_HongKong
+Number of Reviews: 9617
+Positive Reviews: 7744
+Average Review Score: 4.2
+Number of Countries: 115
+
+Park: Disneyland_California
+Number of Reviews: 19406
+Positive Reviews: 16499
+Average Review Score: 4.41
+Number of Countries: 111
+
+Park: Disneyland_Paris
+Number of Reviews: 13629
+Positive Reviews: 9674
+Average Review Score: 3.96
+Number of Countries: 132
+
